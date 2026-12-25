@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-134108-16F8-InfinitelyManyDecimalDigitSumDropsOfSuccessivePowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fa143d994a5f1ea15b3287c879f2d8339f6b8452197800be0b686c7f1458b9f2",
+      "source": {
+        "revision": "2a4b063b0148d546b44fa9897afc3b89d14c8697",
+        "path": "README.md",
+        "sha256": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951",
+        "authors": [
+          "Alessandro Codenotti"
+        ],
+        "locator": "MathOverflow question 211283, first revision, second paragraph, question after the definition of the decimal digit sum",
+        "prior_credit": "Alessandro Codenotti posed this version on MathOverflow after an earlier question on Math Stack Exchange. Erick Wong answered the special case of powers of two on Math Stack Exchange."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ that is not a power of ten, are there infinitely many integers $k\\ge 0$ for which $S(n^k)>S(n^{k+1})$?",
+          "title": "Must the decimal digit sums of successive powers decrease infinitely often?",
+          "value": "The question asks for infinitely many strict decreases for each admissible base. A lower bound for the size of the digit sum alone does not decide this."
+        },
+        "zh": {
+          "statement": "对每个不是十的幂的正整数 $n$，是否都有无穷多个非负整数 $k$ 满足 $S(n^k)>S(n^{k+1})$？",
+          "title": "相邻两次幂的十进制数位和是否会无穷多次下降？",
+          "value": "原问要求每个符合条件的底数都出现无穷多次严格下降。单凭数位和的增长下界无法判断这一点。"
+        }
+      }
+    }
+  }
 }
