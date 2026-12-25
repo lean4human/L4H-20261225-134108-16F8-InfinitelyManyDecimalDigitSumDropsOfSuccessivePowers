@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The base one is excluded by exponent zero of ten. The target may include k zero without affecting the infinitude assertion.",
+      "clause": "decimal",
+      "conclusion": "The term decimalWeight211283 sums the digit list in base ten exactly as the source defines S.",
+      "definitions": "The term decimalWeight211283 sums the digit list in base ten exactly as the source defines S.",
+      "dependencies": "The allowed exponent set is an ordinary set of naturals. The base-two lemma uses the decimal digit sums modulo nine.",
+      "hypotheses": "The base is positive and is excluded when it equals ten raised to any natural exponent.",
+      "nonvacuity": "For base two and exponent four the successive sums are seven and five. The cited special-case argument supplies infinitely many drops.",
+      "quantifiers": "Every positive natural base not equal to a power of ten is included, with infinitely many natural exponents.",
+      "scope_and_credit": "Alessandro Codenotti poses the general question. Erick Wong gives the proof of the special case separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base one is excluded by exponent zero of ten. The target may include k zero without affecting the infinitude assertion.",
+      "clause": "base",
+      "conclusion": "The outer quantifier is over positive natural bases, matching the ordinary nonnegative decimal conventions.",
+      "definitions": "The outer quantifier is over positive natural bases, matching the ordinary nonnegative decimal conventions.",
+      "dependencies": "The allowed exponent set is an ordinary set of naturals. The base-two lemma uses the decimal digit sums modulo nine.",
+      "hypotheses": "The base is positive and is excluded when it equals ten raised to any natural exponent.",
+      "nonvacuity": "For base two and exponent four the successive sums are seven and five. The cited special-case argument supplies infinitely many drops.",
+      "quantifiers": "Every positive natural base not equal to a power of ten is included, with infinitely many natural exponents.",
+      "scope_and_credit": "Alessandro Codenotti poses the general question. Erick Wong gives the proof of the special case separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base one is excluded by exponent zero of ten. The target may include k zero without affecting the infinitude assertion.",
+      "clause": "excluded",
+      "conclusion": "The universal exclusion covers every natural power of ten, including ten to power zero and ten itself.",
+      "definitions": "The universal exclusion covers every natural power of ten, including ten to power zero and ten itself.",
+      "dependencies": "The allowed exponent set is an ordinary set of naturals. The base-two lemma uses the decimal digit sums modulo nine.",
+      "hypotheses": "The base is positive and is excluded when it equals ten raised to any natural exponent.",
+      "nonvacuity": "For base two and exponent four the successive sums are seven and five. The cited special-case argument supplies infinitely many drops.",
+      "quantifiers": "Every positive natural base not equal to a power of ten is included, with infinitely many natural exponents.",
+      "scope_and_credit": "Alessandro Codenotti poses the general question. Erick Wong gives the proof of the special case separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base one is excluded by exponent zero of ten. The target may include k zero without affecting the infinitude assertion.",
+      "clause": "infinitely",
+      "conclusion": "Set.Infinite requires an unbounded set of natural exponents satisfying the comparison.",
+      "definitions": "Set.Infinite requires an unbounded set of natural exponents satisfying the comparison.",
+      "dependencies": "The allowed exponent set is an ordinary set of naturals. The base-two lemma uses the decimal digit sums modulo nine.",
+      "hypotheses": "The base is positive and is excluded when it equals ten raised to any natural exponent.",
+      "nonvacuity": "For base two and exponent four the successive sums are seven and five. The cited special-case argument supplies infinitely many drops.",
+      "quantifiers": "Every positive natural base not equal to a power of ten is included, with infinitely many natural exponents.",
+      "scope_and_credit": "Alessandro Codenotti poses the general question. Erick Wong gives the proof of the special case separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base one is excluded by exponent zero of ten. The target may include k zero without affecting the infinitude assertion.",
+      "clause": "drop",
+      "conclusion": "The earlier digit sum appears on the larger side, with the next exponent on the smaller side.",
+      "definitions": "The earlier digit sum appears on the larger side, with the next exponent on the smaller side.",
+      "dependencies": "The allowed exponent set is an ordinary set of naturals. The base-two lemma uses the decimal digit sums modulo nine.",
+      "hypotheses": "The base is positive and is excluded when it equals ten raised to any natural exponent.",
+      "nonvacuity": "For base two and exponent four the successive sums are seven and five. The cited special-case argument supplies infinitely many drops.",
+      "quantifiers": "Every positive natural base not equal to a power of ten is included, with infinitely many natural exponents.",
+      "scope_and_credit": "Alessandro Codenotti poses the general question. Erick Wong gives the proof of the special case separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b1afb93c9d0ea941cc0ca0ffcbe240b9989e68765c88a5f1410e2ee9a301e709",
+  "repository": "lean4human/L4H-20261225-134108-16F8-InfinitelyManyDecimalDigitSumDropsOfSuccessivePowers",
+  "reviewer_operation": "site-review-A6wKhN4ztBpKDJOVDlOW8gY5lx5uySzpZF_yavXEd4Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original question asks for infinitely many strict decreases in consecutive decimal digit sums for every base outside the powers of ten. The positive-integer reading agrees with the earlier question's ordinary decimal expansion and the case of powers of two. The Lean exclusion includes ten to the zeroth power, so it excludes one. The set of nonnegative exponents is infinite exactly when the desired witnesses occur beyond every natural cutoff. The lower bound on one exponent makes no difference to infinitude. The current MathOverflow answer list contains no answers; the proven base-two case cannot settle the general statement.",
+  "source_digest": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951",
+  "target_id": "proposition"
+}

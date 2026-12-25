@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "sum of the digits",
+      "id": "decimal",
+      "lean_fragment": "(Nat.digits 10 m).sum",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for every $n$",
+      "id": "base",
+      "lean_fragment": "∀ n : ℕ, 0 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not a power of $10$",
+      "id": "excluded",
+      "lean_fragment": "∀ j : ℕ, n ≠ 10 ^ j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many $k$",
+      "id": "infinitely",
+      "lean_fragment": "Set.Infinite {k : ℕ |",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "S(n^k)>S(n^{k+1})",
+      "id": "drop",
+      "lean_fragment": "decimalWeight211283 (n ^ k) > decimalWeight211283 (n ^ (k + 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2a4b063b0148d546b44fa9897afc3b89d14c8697",
+  "reading": {
+    "en": {
+      "contribution": "The question asks for infinitely many strict decreases for each admissible base. A lower bound for the size of the digit sum alone does not decide this.",
+      "credit": "Alessandro Codenotti posed this version on MathOverflow after an earlier question on Math Stack Exchange. Erick Wong answered the special case of powers of two on Math Stack Exchange.",
+      "motivation": "A digit sum can grow without bound and still fall between consecutive exponents. How often must this happen when the base of the power stays fixed?",
+      "statement": "For every positive integer $n$ that is not a power of ten, are there infinitely many integers $k\\ge 0$ for which $S(n^k)>S(n^{k+1})$?",
+      "title": "Must the decimal digit sums of successive powers decrease infinitely often?"
+    },
+    "zh": {
+      "contribution": "原问要求每个符合条件的底数都出现无穷多次严格下降。单凭数位和的增长下界无法判断这一点。",
+      "credit": "Alessandro Codenotti 先在 Math Stack Exchange 提问，后在 MathOverflow 给出本题的表述。Erick Wong 在 Math Stack Exchange 回答了底数为二的特例。",
+      "motivation": "数位和可以趋于无穷，同时在相邻两次幂之间下降。固定底数后，这样的下降是否会一再出现？",
+      "statement": "对每个不是十的幂的正整数 $n$，是否都有无穷多个非负整数 $k$ 满足 $S(n^k)>S(n^{k+1})$？",
+      "title": "相邻两次幂的十进制数位和是否会无穷多次下降？"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-134108-16F8-InfinitelyManyDecimalDigitSumDropsOfSuccessivePowers",
+  "review_scope": {
+    "boundary_cases": "The earlier post explicitly excludes zero from the examples under consideration. Its powers would have constant digit sum from the first positive exponent. One is excluded as the zeroth power of ten. Including exponent zero cannot change infinitude.",
+    "correspondence": {
+      "conclusion": "The question asks for infinitely many strict decreases for each admissible base. A lower bound for the size of the digit sum alone does not decide this.",
+      "correspondence": "The outer universal quantifier fixes the base before forming the set of exponents. The inequality compares the digit sum at an exponent with the one at its successor. Reversing the order in which digits are listed leaves the sum unchanged.",
+      "definitions": "For each natural number $m$, let $S(m)$ be the sum of its decimal digits. The excluded powers of ten include $10^0=1$. The integer $n$ is fixed as the exponent $k$ varies.",
+      "hypotheses": "A fixed positive integer other than a nonnegative integral power of ten, and all nonnegative integer exponents.",
+      "reviewer": "site-review-A6wKhN4ztBpKDJOVDlOW8gY5lx5uySzpZF_yavXEd4Y",
+      "scope": "The earlier post explicitly excludes zero from the examples under consideration. Its powers would have constant digit sum from the first positive exponent. One is excluded as the zeroth power of ten. Including exponent zero cannot change infinitude.",
+      "source_statement": "For every positive integer $n$ that is not a power of ten, are there infinitely many integers $k\\ge 0$ for which $S(n^k)>S(n^{k+1})$?"
+    },
+    "dependencies": "Natural numbers, powers, lists of decimal digits, summation and infinitude of a set.",
+    "domains": "A fixed positive integer other than a nonnegative integral power of ten, and all nonnegative integer exponents.",
+    "nonvacuity": "Two is an admissible base. The special case has a written answer and a separate Lean proof.",
+    "preparer": "site-publication-2a4b063b0148d546b44fa9897afc3b89d14c8697",
+    "reviewer": "site-review-A6wKhN4ztBpKDJOVDlOW8gY5lx5uySzpZF_yavXEd4Y",
+    "source_sha256": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951",
+    "target_digest": "fa143d994a5f1ea15b3287c879f2d8339f6b8452197800be0b686c7f1458b9f2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alessandro Codenotti"
+    ],
+    "locator": "MathOverflow question 211283, first revision, second paragraph, question after the definition of the decimal digit sum",
+    "path": "README.md",
+    "prior_credit": "Alessandro Codenotti posed this version on MathOverflow after an earlier question on Math Stack Exchange. Erick Wong answered the special case of powers of two on Math Stack Exchange.",
+    "revision": "2a4b063b0148d546b44fa9897afc3b89d14c8697",
+    "sha256": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951"
+  },
+  "source_digest": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951",
+  "sources": {
+    "README.md": {
+      "sha256": "e8503ea76719b251c7854fed786fb36a0f075072f6bcfb5f37499052b439c951"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Digits.Defs\nimport Mathlib.Data.Set.Finite.Basic\n\ndef decimalWeight211283 (m : ℕ) : ℕ := (Nat.digits 10 m).sum\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 0 < n → (∀ j : ℕ, n ≠ 10 ^ j) →\n    Set.Infinite {k : ℕ | decimalWeight211283 (n ^ k) > decimalWeight211283 (n ^ (k + 1))}\n",
+    "state": "preparing",
+    "target_digest": "fa143d994a5f1ea15b3287c879f2d8339f6b8452197800be0b686c7f1458b9f2"
+  },
+  "target_id": "proposition"
+}
